@@ -4,7 +4,7 @@
 
   ゲームパッド /joy ─▶ テレオペ指令生成（teleop_twist_joy）─▶ /cmd_vel_teleop ─┐
                └────▶ 走行モード管理（drive_mode_node）─▶ /drive/mode ─────────┤
-  経路計画 ─▶ /cmd_vel_nav ─▶ 安全停止 ─▶ /cmd_vel_auto ────────────────────────┼▶ 駆動指令の選択 ─▶ /cmd_vel
+  経路計画 ─▶ /navigation/cmd_vel_nav ─▶ 安全停止 ─▶ /cmd_vel_auto ────────────────────────┼▶ 駆動指令の選択 ─▶ /cmd_vel
                                                                                 │   （cmd_selector_node）
 """
 

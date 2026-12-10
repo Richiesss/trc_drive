@@ -3,7 +3,7 @@
 <package format="3">
   <name>trc_drive</name>
   <version>0.1.0</version>
-  <description>走行モード管理・テレオペ指令生成・駆動指令の選択（/cmd_vel の送り手はここだけ）。/cmd_vel → 車輪は MCU ブリッジ（trc_mcu_bridge）</description>
+  <description>走行モード管理・テレオペ指令生成・駆動指令の選択（/cmd_vel の送り手はここだけ）。/cmd_vel → 車輪は MCU ブリッジ（trc_wheel）</description>
   <maintainer email="richiesss@users.noreply.github.com">Ryo Shimano</maintainer>
   <license>Apache-2.0</license>
 
