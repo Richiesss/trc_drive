@@ -3,13 +3,12 @@
 <package format="3">
   <name>trc_drive</name>
   <version>0.1.0</version>
-  <description>Jetson 側の駆動：走行モード管理・駆動指令の選択、/cmd_vel → 左右の車輪の目標速度（マイコンへ）、車輪のエンコーダ → 車輪オドメトリ</description>
+  <description>走行モード管理・テレオペ指令生成・駆動指令の選択（/cmd_vel の送り手はここだけ）。/cmd_vel → 車輪は MCU ブリッジ（trc_mcu_bridge）</description>
   <maintainer email="richiesss@users.noreply.github.com">Ryo Shimano</maintainer>
   <license>Apache-2.0</license>
 
   <exec_depend>rclpy</exec_depend>
   <exec_depend>geometry_msgs</exec_depend>
-  <exec_depend>nav_msgs</exec_depend>
   <exec_depend>sensor_msgs</exec_depend>
   <exec_depend>std_msgs</exec_depend>
   <exec_depend>trc_msgs</exec_depend>
