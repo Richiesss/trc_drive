@@ -4,7 +4,7 @@
   ros2 launch trc_drive command.launch.py initial_mode:=auto joy:=false   # シミュレーター
 
   ゲームパッド /joy ─▶ teleop_twist_joy ─▶ /cmd_vel_teleop ─┐
-               └────▶ drive_mode ─▶ /drive/mode ──────────┼▶ cmd_selector ─▶ /cmd_vel（→ base_driver）
+               └────▶ drive_mode ─▶ /drive/mode ──────────┼▶ cmd_selector ─▶ /cmd_vel（→ MCU ブリッジ）
   安全停止 ─▶ /cmd_vel_auto ─────────────────────────────────┘
 
 モードは別のターミナルからも切り替えられる:

@@ -1,6 +1,6 @@
 # trc_drive
 
-走行モード管理・駆動指令の選択・/cmd_vel ⇄ 左右の車輪の速さ（マイコンへの指令と車輪オドメトリ）
+走行モード管理・テレオペ指令生成・駆動指令の選択（/cmd_vel の送り手はここだけ。/cmd_vel → 車輪は MCU ブリッジの trc_mcu_bridge）
 
 鳥取ローバーチャレンジ 2027 のローバーのソフトの 1 機能（ROS 2 Jazzy）。
 ワークスペースのそろえ方・ほかの機能とのつなぎ方（I/F 表）・試験の回し方は [trc2027-rover](https://github.com/Richiesss/trc2027-rover) を参照。
